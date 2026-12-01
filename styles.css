@@ -5,7 +5,7 @@
   --ink: #111111;
   --muted: #888888;
   --line: #e2e2e2;
-  --fs: 14px;
+  --fs: 15px;
   --col: 540px;
   --feed-w: 1200px;
   --pad: 24px;
@@ -219,9 +219,9 @@ a {
 html {
   -webkit-text-size-adjust: 100%;
   overflow-x: clip;
-  font-size: 14px;
+  font-size: var(--fs);
   font-family: var(--font);
-  line-height: 1.68;
+  line-height: 1.5;
   font-feature-settings: normal;
 }
 
@@ -232,7 +232,7 @@ body {
   color: var(--ink);
   font-family: var(--font);
   font-size: var(--fs);
-  line-height: 1.68;
+  line-height: 1.5;
   font-weight: 400;
   letter-spacing: -0.006em;
   -webkit-font-smoothing: antialiased;
@@ -718,7 +718,6 @@ body {
   }
   .yonder-quality p {
     max-width: 22ch;
-    line-height: 1.6;
     text-wrap: balance;
   }
 }
